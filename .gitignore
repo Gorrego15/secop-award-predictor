@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+env/
+.env
+
+# Heavy data files and results
+data/
+files/
+mlruns/
+
+# Cached Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
